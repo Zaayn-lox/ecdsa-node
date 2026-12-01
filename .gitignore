@@ -1,0 +1,9 @@
+**/node_modules/
+**/dist/
+client/private/keys.txt
+*.log
+.cache/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

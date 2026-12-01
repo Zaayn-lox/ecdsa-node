@@ -1,0 +1,14 @@
+These keys are public demo credentials for this educational project only
+Never use them for real cryptocurrency or any real account
+
+PAIR 1, balance 100
+private key: b5406c38f03d9be5b1632b8340815e39d40caeda681f8492f51aa16b511fbc50
+public key:  020bea586e79101626752576f5b297d4de88c87e7f93faa8b23e862c0b5cf488e3
+
+PAIR 2, balance 50
+private key: 753ca2de5967de158a2802e96630725e7808516871e7e7bb8daea99c1ded94fc
+public key:  02e2bfdb015b714ab157f93a1446e4d41ea96db07de7c140810b7de8687bb97948
+
+PAIR 3, balance 75
+private key: e072879f5cee2ba5a499a139a76a5cf415400061d7637dd8cabb1e4c6d97737d
+public key:  02002f66bc3af9c5e85a630b9c6ed33d389087a03669335e8f6ab29d2221299193
